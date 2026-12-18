@@ -199,7 +199,9 @@ Or use the helper script:
 bash generate-unified-report.sh
 ```
 
-The generator combines the pytest JSON output, Newman JSON output, and the formal test plan in `Server/tests/Flask_CRUD_TestPlan_44TCs.csv`. It reports pass/fail results, failed test details, Newman-to-test-case mapping, and automation coverage.
+The generator combines the pytest JSON output, Newman JSON output, and the form
+
+al test plan in `Server/tests/Flask_CRUD_TestPlan_44TCs.csv`. It reports pass/fail results, failed test details, Newman-to-test-case mapping, and automation coverage.
 
 The generated report is saved to `Server/tests/unified_report/comprehensive-test-report.html`.
 

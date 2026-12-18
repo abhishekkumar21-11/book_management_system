@@ -7,9 +7,13 @@ import os
 app = Flask(__name__)
 CORS(app)
 
-DB_PATH = os.path.join(os.path.dirname(__file__), 'books.db')
+DB_PATH = os.environ.get(
+    'BOOKS_DB_PATH',
+    os.path.join(os.path.dirname(__file__), 'data', 'books.db')
+)
 
 def get_db_connection():
+    os.makedirs(os.path.dirname(DB_PATH) or '.', exist_ok=True)
     connection = sqlite3.connect(DB_PATH)
     connection.row_factory = sqlite3.Row
     return connection

@@ -1,0 +1,18 @@
+services:
+  api:
+    build:
+      context: ./Server
+    ports:
+      - "5001:5001"
+    environment:
+      BOOKS_DB_PATH: /app/data/books.db
+    volumes:
+      - ./Server/data:/app/data
+
+  client:
+    build:
+      context: ./Client
+    ports:
+      - "8080:80"
+    depends_on:
+      - api

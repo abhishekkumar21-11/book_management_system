@@ -1,7 +1,7 @@
 import sqlite3
 import os
 
-DB_PATH = os.path.join(os.path.dirname(__file__), 'books.db')
+DB_PATH = os.path.join(os.path.dirname(__file__), 'data', 'books.db')
 
 sample_books = [
     ("Scribner", "The Great Gatsby", "1925-04-10", 10.99),
